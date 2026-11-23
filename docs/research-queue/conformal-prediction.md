@@ -10,7 +10,7 @@ a quantile. That makes it the cheapest honest uncertainty method available,
 and it is now applied to LLM outputs, judges and agents. The guarantee is
 marginal, not per-input, and it breaks under distribution shift, which is
 where most current research sits. `content.json` covers calibration
-(evaluation/02) and prediction intervals for forecasts (timeseries/06) and has
+(mlops/04) and prediction intervals for forecasts (timeseries/06) and has
 no mention of conformal methods.
 
 ## Proposed outline
@@ -23,7 +23,7 @@ no mention of conformal methods.
 7. Conformal methods for LLMs: multiple-choice sets, semantic-entropy scores, abstention, LLM-as-judge intervals, and where the guarantee is weaker than it looks
 8. References
 
-Links: stats/04 (inference), evaluation/02 (calibration), timeseries/06
+Links: stats/04 (inference), mlops/04 (calibration), timeseries/06
 (prediction intervals), quant/06 (VaR backtesting as a coverage test),
 issue #16 (LLM evaluation).
 
