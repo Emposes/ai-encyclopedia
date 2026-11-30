@@ -57,7 +57,7 @@ Case-study material, unreviewed (seen as search snippets only; verify before cit
   material already in the encyclopedia, and is the cleanest worked example of
   search plus a verifier.
 - Durability: high for sections 1-7 (four Nature papers, a stable toolchain).
-  Low for the section 8 case study as fact: the claim is weeks old and
+  Low for the section 8 case study as fact: the claim is days old and
   unreviewed. It is proposed as an exercise in reading such claims, and the
   section should be rewritten once experts have ruled on it.
 

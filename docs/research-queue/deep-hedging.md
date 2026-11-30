@@ -38,7 +38,7 @@ Peer-reviewed anchors:
 - Whalley & Wilmott, "An Asymptotic Analysis of an Optimal Hedging Model for Option Pricing with Transaction Costs", Mathematical Finance 7(3), 1997
 - Föllmer & Schied, "Convex measures of risk and trading constraints", Finance and Stochastics 6, 2002
 - Cao, Chen, Hull, Poulos, "Deep Hedging of Derivatives Using Reinforcement Learning", Journal of Financial Data Science 3(1), 2021
-- Horvath, Teichmann, Žurić, "Deep Hedging under Rough Volatility", Risks 9(7), 2021
+- Horvath, Teichmann, Žurič, "Deep Hedging under Rough Volatility", Risks 9(7), 2021
 - "Distributional Adversarial Attacks and Training in Deep Hedging", NeurIPS 2025; arXiv 2508.14757
 
 Preprints:
